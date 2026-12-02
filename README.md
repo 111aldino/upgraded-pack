@@ -16,3 +16,4 @@ chili crisp, dan acar bawang merah cepat untuk asam segar penyeimbang.
 Teks resep berbahasa Inggris, 984 karakter (gate 1–1000, target 850–990),
 berisi jumlah persis per komponen, langkah berurutan dengan waktu dan
 level panas, 2 variasi, dan 3 tips rich / seimbang / tidak lembek.
+Semua bahan supermarket biasa — upgrade-nya di teknik, bukan di belanjaan.
